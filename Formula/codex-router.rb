@@ -2,26 +2,26 @@ class CodexRouter < Formula
   desc "Route Codex requests to a model and reasoning effort based on task complexity"
   homepage "https://github.com/alexei-led/codex-router"
   # The tap updater requires an explicit version, even though brew audit flags it as redundant.
-  version "0.14.0"
+  version "0.14.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/alexei-led/codex-router/releases/download/v#{version}/codex-router-darwin-arm64"
-      sha256 "cee9e8b0ddbd23422780fd7a63c93580c4095ac903ea6405be57ab663a046508"
+      sha256 "ee34e58ff7807092984028bad36cb4cbbfa61a19264ff3fef91dfb00d920119d"
     else
       url "https://github.com/alexei-led/codex-router/releases/download/v#{version}/codex-router-darwin-amd64"
-      sha256 "ab79a4b230d0dedc27bfab67f2869335b8b47709443e1eb4f9ca650d7a7d9d25"
+      sha256 "211c61d37ef62a7381f9802fa99ea39410540c40ff39aec4bc4103c5c59fd073"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/alexei-led/codex-router/releases/download/v#{version}/codex-router-linux-arm64"
-      sha256 "b75ace22bbb3054ffbdb7198b97370b84219efd713a08755645a9a8848b614e1"
+      sha256 "2fe6e961f7f2645346e3965e3b9f9db5800abcc472ce42d00514275f8f734454"
     else
       url "https://github.com/alexei-led/codex-router/releases/download/v#{version}/codex-router-linux-amd64"
-      sha256 "96441f5a2f2a7966cc2891a25225ffe62a1bfa1af4e461abf7fb36db44a82758"
+      sha256 "89f27e7c25a57f9133d253ee0028a9b70254860b61716c2b4b89449e9e6f8ec8"
     end
   end
 
