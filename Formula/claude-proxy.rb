@@ -2,26 +2,26 @@ class ClaudeProxy < Formula
   desc "Local native Anthropic API proxy for Claude Code"
   homepage "https://github.com/alexei-led/claude-proxy"
   # The tap updater requires an explicit version.
-  version "0.6.6"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/alexei-led/claude-proxy/releases/download/v#{version}/claude-proxy_darwin_arm64"
-      sha256 "ee548536ce64c604e749bddde1e90e74ce9827f01ffb8f2dd059e9c2feacfb43"
+      sha256 "71f07e0b37d204e91dcb95ad0e57d16e115c57cfb8c3c0d48e702a0158958522"
     else
       url "https://github.com/alexei-led/claude-proxy/releases/download/v#{version}/claude-proxy_darwin_amd64"
-      sha256 "84ddcea202e618b9843e49f0649403a058cfe90f06bd8ebcb18b308dcbc7d1a5"
+      sha256 "e75e6d26aebc4829d972c1d13d0dea90331a73e6bf1ab5cd0fb16f0611c4deae"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/alexei-led/claude-proxy/releases/download/v#{version}/claude-proxy_linux_arm64"
-      sha256 "de4cd9938067709cec1923e1ae43ef0b5e16a050c06ac47f0492fe4a219e7da2"
+      sha256 "3a7038504fdf2335d08a8b751f61c167515ebd8700fc14fec95a78548a2d3d4c"
     else
       url "https://github.com/alexei-led/claude-proxy/releases/download/v#{version}/claude-proxy_linux_amd64"
-      sha256 "54185340b2a8fb649566ce4df2a2a07ed5115a49ef7491fb3bf711632ecf89ee"
+      sha256 "9490703ffd424df325ba3cb39d07f82097cbc21aa01fd88e245797e06ebd035f"
     end
   end
 
