@@ -17,11 +17,12 @@ class AgentHub < Formula
 
   def caveats
     <<~EOS
-      Connect the hub to Claude Code and Pi, one time only:
+      Connect the hub to Claude Code and Pi, and open the page, one time only:
         agent-hub install
-
-      Then, and after each update:
         agent-hub open
+
+      After an update, a hub that runs changes to the new version by itself.
+      Type /reload in Pi.
     EOS
   end
 
