@@ -2,9 +2,9 @@ class AgentHub < Formula
   desc "One page in agterm for the tasks of Claude Code and Pi agents"
   homepage "https://github.com/alexei-led/agent-hub"
   # The tap updater requires an explicit version that the URL uses, even though brew style wants the URL first.
-  version "0.3.0"
+  version "0.3.1"
   url "https://github.com/alexei-led/agent-hub/archive/refs/tags/v#{version}.tar.gz"
-  sha256 "33a7b6d1565ae861f82cd3716f888cb6a7c1383d282ba5ef1e30bc709ac98ebb"
+  sha256 "14d5556d68f664b61d92293da69eeed03c49ba9d6197113bf42ff28171717c74"
   license "MIT"
 
   depends_on :macos
